@@ -472,6 +472,5 @@ FinAlgoritmo
 
 *Un párrafo sobre qué aprendiste al elegir tipos de datos y por qué crees que es importante hacerlo correctamente antes de programar.*
 
-&#91;## Reflexión final
-
+&#91;
 En este taller aprendí que escoger el tipo de dato no es un detalle, porque de eso depende que el programa dé el resultado correcto. Antes pensaba que un número era simplemente un número, pero ahora entiendo que un Entero y un Real se comportan distinto: por ejemplo, 10 / 3 da 3 con enteros y 3.33 con reales. También aprendí que no siempre hace falta una variable lógica, porque a veces la comparación se puede poner directo en el `Si`. En ejercicios como el promedio, el salario neto y el factorial vi que una mala elección me habría dado resultados errados o un desbordamiento. Creo que es importante pensarlo bien antes de programar porque así se evitan errores difíciles de encontrar después, y el algoritmo queda más claro y ordenado.\]

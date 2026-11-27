@@ -1,11 +1,13 @@
 # Taller: Manejo de Arrays en Lógica de Programación
 
-**Estudiante:** Miller Alexander Garzon
 **Asignatura:** Lógica de Programación
-**Tema:** Arreglos (vectores y matrices)
-**Fecha:** 20-11-2026
 
----
+**Tema:**  Arreglos (vectores y matrices)
+
+**Estudiante:** Miller Alexander Garzon
+
+**Fecha de entrega:** \[20-2026\]
+
 
 ## Parte 1: Resumen sobre arreglos
 
