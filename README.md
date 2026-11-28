@@ -4,7 +4,7 @@
 
 **Asignatura:** Lógica de Programación
 
-**Basado en:** *Lógica de programación*, de Omar Iván Trejos Buriticá
+**Basado en:** *Lógica de programación*
 
 ## Descripción
 
