@@ -66,9 +66,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 2: Determinar si un número es positivo
 
@@ -106,9 +103,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 3: Convertir una letra a mayúscula
 
@@ -153,9 +147,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 4: Calcular el promedio de tres notas
 
@@ -198,9 +189,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 5: Validar si un usuario puede votar
 
@@ -240,9 +228,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 6: Concatenar nombre y apellido
 
@@ -282,9 +267,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 7: Diferencia entre aritmética entera y real
 
@@ -328,9 +310,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 8: Calcular el salario neto
 
@@ -375,9 +354,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 9: Determinar si un carácter es una vocal
 
@@ -416,9 +392,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ### Ejercicio 10: Calcular el factorial de un número
 
@@ -464,9 +437,6 @@ FinAlgoritmo
 
 **Prueba de escritorio (opcional)**
 
-| Entradas | Proceso | Salida |
-| --- | --- | --- |
-|  |  |  |
 
 ## Reflexión final
 
