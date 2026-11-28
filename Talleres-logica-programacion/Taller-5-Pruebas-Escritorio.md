@@ -295,3 +295,7 @@ Fin
 *Un párrafo sobre qué aprendiste al realizar las pruebas de escritorio y por qué crees que son importantes antes de programar.*
 
 &#91;Al realizar las pruebas de escritorio aprendí que un algoritmo no se puede dar por bueno solo porque "parece" correcto: hay que ejecutarlo paso a paso, como lo haría un computador, para comprobarlo. Seguir cada instrucción y anotar el valor de las variables en la tabla me ayudó a entender cómo funcionan los ciclos, las decisiones y los acumuladores. También me hizo notar casos que a simple vista se pasan por alto, como qué ocurre cuando a = b en el mayor de dos números, cuando n = 1 en la suma, o cuando el usuario falla los tres intentos de la contraseña. Considero que estas pruebas son importantes antes de programar porque permiten encontrar errores de lógica cuando todavía es fácil y barato corregirlos, y evitan perder tiempo depurando un código construido sobre una idea equivocada. Además, la tabla sirve como documentación del comportamiento del algoritmo y me da más seguridad de que el programa final hará lo que debe hacer.\]
+
+
+
+[⬅ Volver al README](../../README.md)

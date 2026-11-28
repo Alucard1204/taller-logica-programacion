@@ -865,3 +865,7 @@ Los números primos son:
 ## Reflexión final
 
 Con este taller aprendí que los arreglos resuelven un problema muy práctico. En lugar de crear una variable distinta para cada dato (nota1, nota2, nota3…), puedo guardar muchos valores bajo un mismo nombre y manejarlos con un índice. Al combinarlos con ciclos, tareas como sumar, contar pares, buscar el menor, invertir un vector o transponer una matriz se resuelven con pocas líneas, sin importar cuántos datos haya. Los ejercicios con matrices me mostraron la importancia de los ciclos anidados y de no confundir los índices de fila y columna. También aprendí a declarar bien las dimensiones y a no salirme del rango, porque un error ahí produce resultados incorrectos. Las pruebas de escritorio me ayudaron a seguir paso a paso cómo cambian las variables y a encontrar errores antes de ejecutar el algoritmo. Creo que los arreglos son fundamentales porque casi todos los programas reales trabajan con colecciones de datos, como listas de estudiantes, inventarios o tablas. Además, son la base de algoritmos más avanzados de búsqueda y ordenamiento.
+
+
+
+[⬅ Volver al README](../../README.md)
